@@ -1,0 +1,64 @@
+{
+  "tickets": [
+    {
+      "id": "bf3b80d4-f965-421f-9435-486eb1c6b38d",
+      "title": "Problema en login",
+      "description": "El usuario no puede iniciar sesión",
+      "status": "nuevo",
+      "priority": "high",
+      "assignedUser": null,
+      "createdAt": "2025-09-20T14:38:50.159Z"
+    },
+    {
+      "id": "e93a4ce8-ec74-4168-9454-39a0118349a1",
+      "title": "Error en login",
+      "description": "No carga la página de inicio de sesión",
+      "status": "nuevo",
+      "priority": "high",
+      "assignedUser": null,
+      "createdAt": "2025-09-20T14:52:29.740Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "435ac3c2-3ab9-48be-b5d7-76b6ccea75c2",
+      "type": "email",
+      "message": "Nuevo ticket creado: Problema en login",
+      "status": "pending",
+      "ticketId": "bf3b80d4-f965-421f-9435-486eb1c6b38d",
+      "createdAt": "2025-09-20T14:38:50.164Z"
+    },
+    {
+      "id": "8875a99d-db69-472d-86fa-0e0971c7c0ab",
+      "type": "email",
+      "message": "Nuevo ticket creado: Error en login",
+      "status": "pending",
+      "ticketId": "e93a4ce8-ec74-4168-9454-39a0118349a1",
+      "createdAt": "2025-09-20T14:52:29.741Z"
+    },
+    {
+      "id": "6ad84c62-1148-4d43-abfd-2548db663510",
+      "type": "email",
+      "message": "Nuevo ticket creado: Error en login",
+      "status": "pending",
+      "ticketId": "04dc4b6a-fe5f-444e-917b-38c99391c8ac",
+      "createdAt": "2025-09-20T14:52:49.399Z"
+    },
+    {
+      "id": "ee9baae8-c3c0-4fb6-a101-eba4765518ea",
+      "type": "email",
+      "message": "El ticket 04dc4b6a-fe5f-444e-917b-38c99391c8ac fue asignado a Sergio Reyes",
+      "status": "pending",
+      "ticketId": "04dc4b6a-fe5f-444e-917b-38c99391c8ac",
+      "createdAt": "2025-09-20T14:53:36.535Z"
+    },
+    {
+      "id": "edb5686d-cb1a-4046-92b9-ae9bf0460bc4",
+      "type": "push",
+      "message": "El ticket 04dc4b6a-fe5f-444e-917b-38c99391c8ac cambió a asignado",
+      "status": "pending",
+      "ticketId": "04dc4b6a-fe5f-444e-917b-38c99391c8ac",
+      "createdAt": "2025-09-20T14:56:13.514Z"
+    }
+  ]
+}
